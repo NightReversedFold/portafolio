@@ -1,0 +1,68 @@
+<section class="basis-full mt-25" id="Functionality">
+    <section class="">
+        <article class="bg-[#111213] flex flex-col flex-wrap gap-y-5 justify-center px-10 py-10 text-center gap-y-5">
+                <h2 class="text-3xl">¿Cómo funciona?</h2>
+                <p class="">
+                    La lógica es bastante simple; el framework tiene una parte del cliente y otra del servidor, hay un solo LocalScript y un solo ServerScript en todo el framework, lo demás funciona solamente con scripts modulares. <br>
+                    Tanto la parte del servidor como la del cliente se dividen en dos secciones: Carpeta Framework (donde irán todos los componentes del juego: eventos, data stores...) y la carpeta con los módulos, que se encargan de hacer funcionar el servidor o cliente.
+                </p>
+                <figure class="basis-full flex flex-wrap justify-center ">
+                    <img class=" border-white size-50" src="/public/Static/componetizer/e1.png" alt="">
+                </figure>
+                <p>
+                    La primera parte (la carpeta Framework) es donde irán todos los componentes del juego:
+                </p>
+                <figure class="basis-full flex flex-wrap justify-center ">
+                    <img class=" border-white size-50" src="/public/Static/componetizer/e2.png" alt="">
+                </figure>
+                <p>
+                    Aquí irán todas las clases (componentes) esta sección es la única que 
+					Se tiene que manipular (agregar componentes) para empezar a crear juegos en la parte del servidor.
+					
+                    Y la otra parte (el script modular 'Main' que funciona como carpeta) es donde están todos los módulos responsables de que la parte del servidor funcione, aquí es donde también se almacenan los módulos creados por otros desarrolladores. Esta parte es la que se tiene que manipular si es que se quiere modificar el comportamiento del framework (de parte del servidor) o agregar mas funciones.
+                </p>
+                <figure class="basis-full flex flex-wrap justify-center ">
+                    <img class=" border-white size-50" src="/public/Static/componetizer/e3.png" alt="">
+                </figure>
+                <p>
+                    Esta es la estructura general de parte del cliente que se encuentra en StarterPlayerScripts en StarterPlayer:
+                </p>
+                <figure class="basis-full flex flex-wrap justify-center ">
+                    <img class=" border-white size-50" src="/public/Static/componetizer/e4.png" alt="">
+                </figure>
+                <p>
+                    Al igual que en la parte del servidor esta tambien se divide en dos secciones con el mismo proposito.
+                </p>
+                <figure class="basis-full flex flex-wrap justify-center ">
+                    <img class=" border-white size-50" src="/public/Static/componetizer/e5.png" alt="">
+                </figure>
+                <p>
+                    						
+					Esta es la primera (la carpeta ClientFramework), donde igualmente solamente irán las clases (componentes) y al igual que la parte del servidor; es la unica parte que se tiene que manipular (agregar clases) para empezar a crear juegos (en la parte del cliente) 
+					
+                    Y después está la siguiente sección (el script modular Player que funciona como carpeta), donde al igual que la parte del servidor esta solo se tiene que manipular para modificar la funcionalidad del framework de parte del cliente.
+                </p>
+                <figure class="basis-full flex flex-wrap justify-center ">
+                    <img class=" border-white size-50" src="/public/Static/componetizer/e6.png" alt="">
+                </figure>
+        </article>
+    </section>
+
+    <section class="mt-20">
+        <article class="bg-[#111213] flex flex-col flex-wrap gap-y-5 justify-center px-10 py-10 text-center gap-y-5">
+            <h2 class="text-2xl"> Así es como se suelen ver las carpetas Framework en un juego:</h2>
+
+        
+          <div class="flex flex-row flex-wrap justify-center gap-x-5">
+            <figure class=" flex flex-wrap justify-center items-center ">
+                <img class="basis-full border-white h-100" src="/public/Static/componetizer/e7.png" alt="">
+                <p class="ml-5">(Servidor)</p>
+            </figure>
+            <figure class="flex flex-wrap justify-center items-center ">
+                <img class="basis-full border-white h-100" src="/public/Static/componetizer/e8.png" alt="">
+                <p class="ml-5">(Cliente)</p>
+            </figure>
+          </div>
+        </article>
+    </section>
+</section>

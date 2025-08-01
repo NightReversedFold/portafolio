@@ -1,0 +1,232 @@
+<%- include("../partials/header.ejs")%>
+
+    <article class="flex flex-col justify-center ">
+        <header class="flex flex-wrap basis-full h-25 ">
+            <%- include("../gamesPartials/header.ejs") %>
+
+                <div class="w-full flex items-center justify-center flex-col">
+                    <h1 class="w-full text-sky-50 text-center text-8xl  px-10 py-10">Gestor de usuarios</h1>
+                    <a target="_blank"
+                        class="w-fit text-cyan-500 text-center text-3xl  px-10 underline transition hover:text-amber-50"
+                        href="https://github.com/NightReversedFold/Gestor-de-usuarios">Repositorio del programa en
+                        GitHub
+                    </a>
+                    <a class="w-fit text-amber-500 text-center text-3xl  px-10 underline transition hover:text-emerald-50"
+                        target="_blank"
+                        href="https://github.com/NightReversedFold/Gestor-de-usuarios/releases/tag/v1.0">Descargar el
+                        ejecutable para probarlo</a>
+                </div>
+
+        </header>
+
+        <section class="mt-45">
+            <section>
+                <article class="bg-[#111213] flex flex-wrap justify-center  items-center px-10 py-10">
+                    <p class="text-center font-primary ">
+                        Esta pequeña aplicación permite simular un gestor de contactos, en donde puedes agregar,
+                        eliminar, y
+                        editar "contactos".
+                        Todos los datos se guardan en una base de datos en formato JSON en la misma carpeta de la
+                        aplicación.
+                    </p>
+
+                </article>
+            </section>
+
+            <section class="mt-40 ">
+                <div
+                    class="text-center flex flex-col items-center justify-center font-primary bg-[#111213] px-10 py-10">
+                    <header>
+                        <h2 class=" text-6xl ">Ventanas</h2>
+                    </header>
+
+                    <section class="flex flex-col gap-y-5">
+                        <h3 class="text-3xl mt-30">
+                            Ventana principal
+                        </h3>
+
+                        <p>
+                            Está primero la ventana principal; esta ventana se muestra para que selecciones la
+                            acción
+                            que
+                            quieres realizar.
+                            Hay 6 opciones: Agregar usuario, Editar usuario, Eliminar usuario, Obtener Usuario,
+                            Obtener
+                            Usuarios
+                            y Salir.
+
+                            Las entradas para las respuestas se irán pidiendo conforme se vayan respondiendo.
+                        </p>
+
+                        <figure class="basis-full flex justify-center">
+                            <img class="w-100 h-60 border-1 border-white object-fill"
+                                src="/public/Static/python/gestorUsuarios/Principal.png" alt="">
+                        </figure>
+                    </section>
+
+
+                    <section class="flex flex-col gap-y-5">
+                        <h3 class="text-3xl mt-30">
+                            Agregar usuario
+                        </h3>
+
+
+                        <figure class="basis-full flex justify-center">
+                            <img class="w-100 h-60 border-1 border-white object-fill"
+                                src="/public/Static/python/gestorUsuarios/AgregarUsuario.png" alt="">
+                        </figure>
+
+                        <p>
+                            si se deja algun campo vacio aparecerá "Campo vacio" a la hora de mostrar el
+                            usuario/usuarios.
+                            <br>
+                            la aplicación dará la opción de agregar otro usuario al terminar de agregar uno.
+
+                        </p>
+
+                        <p>
+                        </p>
+                    </section>
+
+
+                    <section class="flex flex-col gap-y-5">
+                        <h3 class="text-3xl mt-30">
+                            Editar usuario
+                        </h3>
+
+                        <figure class="basis-full flex justify-center">
+                            <img class="w-100 h-60 border-1 border-white object-fill"
+                                src="/public/Static/python/gestorUsuarios/EditarUsuario.png" alt="">
+                        </figure>
+
+                        <p>
+                            Al elejir esta opción se le pedirá al usuario que ponga el nombre, correo o número
+                            de teléfono del contacto que se quiere editar,
+                            una vez que la aplicación lo encuentre aparecerá el menú de la imagen de arriba para que
+                            se seleccione la propiedad del usuario que se quiere modificar.
+                            al terminar de editar la propiedad se le preguntará al usuario si desea editar otra
+                            propiedad.
+                        </p>
+
+
+                    </section>
+
+                    <section class="flex flex-col gap-y-5">
+                        <h3 class="text-3xl mt-30">
+                            Eliminar usuario
+                        </h3>
+
+
+                        <figure class="basis-full flex justify-center">
+                            <img class="w-100 h-60 border-1 border-white object-fill"
+                                src="/public/Static/python/gestorUsuarios/EliminarUsuario.png" alt="">
+                        </figure>
+
+                        <p>
+                            Al elejir esta opción se le pedirá igualmente al usuario que ingrese el usuario que
+                            desea eliminar mediante el nombre, correo o número de teléfono;
+                            si es que se encuentra se le pedirá confirmar si realmente quiere eliminarlo.
+                        </p>
+                    </section>
+
+                    <section class="flex flex-col gap-y-5">
+                        <h3 class="text-3xl mt-30">
+                            Obtener usuario
+                        </h3>
+
+                        <figure class="basis-full flex justify-center">
+                            <img class="w-100 h-60 border-1 border-white object-fill"
+                                src="/public/Static/python/gestorUsuarios/ObtenerUsuario.png" alt="">
+                        </figure>
+
+                        <p>
+                            esta opción simplemente muestra la información completa de un usuario, la entrada pide
+                            que se ingrese el nombre, correo o teléfono del usuario del que se desea obtener
+                            información, al igual que las otras opciones.
+                        </p>
+
+
+                    </section>
+
+                    <section class="flex flex-col gap-y-5">
+                        <h3 class="text-3xl mt-30">
+                            Obtener usuarios
+                        </h3>
+
+
+                        <figure class="basis-full flex justify-center">
+                            <img class="w-100 h-60 border-1 border-white object-fill"
+                                src="/public/Static/python/gestorUsuarios/ObtenerUsuarios.png" alt="">
+                        </figure>
+
+                        <p>
+                            Esta opción muestra todos los contactos registrados en la base de datos.
+                        </p>
+                    </section>
+
+
+                </div>
+
+
+            </section>
+
+            <section class="mt-40">
+                <div class="text-center flex flex-wrap justify-center  font-primary bg-[#111213] px-10 py-10">
+                    <div class="">
+                        <header>
+                            <h2 class=" text-6xl ">Acerca de la estructura del programa</h2>
+                        </header>
+
+
+                        <p class="mt-5">
+                            El programa está estructurado en 3 clases principales, cada una en un archivo diferente; la
+                            clase <code class="bg-neutral-800 p-1">Usuario.py</code>
+                            la clase <code class="bg-neutral-800 p-1">ManejadorDeVentana.py</code> y la clase <code
+                                class="bg-neutral-800 p-1"> GestorDeUsuarios.py</code>
+                            Solamente utilicé un módulo externo llamado <a target="_blank"
+                                href="https://pypi.org/project/tabulate/" class="underline">Tabulate</a> para poder
+                            imprimir la información en formato de
+                            tablas.
+
+                            Todo el programa está orientado a objetos, cada cosa separada por esas clases para mantener
+                            todo muy limpio y escalable.
+
+                            <br><br>
+                            El manejador de ventana se encarga de imprimir y manejar las funcionalidades del
+                            GestorDeUsuarios.
+
+                            <br><br><br>
+
+                            El gestor de usuarios se encarga de almacenar en la base de datos los usuarios, al igual que
+                            cargarlos en un array de <code class="bg-neutral-800 p-1">Usuarios</code> y gestionar todo
+                            lo
+                            que tenga que ver con usuarios, como crearlos, eliminarlos, buscar usuarios que coincidan
+                            con la
+                            información que se le de a la función etc.
+                            <br><br><br>
+
+                            La clase Usuario simplemente se encarga de manejar los setters y los getters del usuario, y
+                            unas
+                            funcionalidades extra como comparar información para checar si coincide con alguno de los
+                            datos
+                            de la clase.
+                        </p>
+
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+        </section>
+    </article>
+
+
+
+    <script type="module" src="/public/componetizerIndex.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-python.min.js"></script>
+
+    <%- include("../partials/footer.ejs")%>

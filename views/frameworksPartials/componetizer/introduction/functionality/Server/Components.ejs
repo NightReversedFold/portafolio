@@ -1,0 +1,54 @@
+<section class="basis-full mt-25" id="Functionality">
+    <section class="">
+        <article class="bg-[#111213] flex flex-col flex-wrap gap-y-5 justify-center px-10 py-10 text-center gap-y-5">
+            <h2 class="text-3xl">¿Qué son los componentes?</h2>
+
+            <p>
+                Los componentes son simplemente clases de LuaU
+                
+     
+            </p>
+
+            <pre class="!bg-[#161719] !p-0 !m-0 ">
+                <code class="language-lua">
+                                             local module = {}
+                                             module.__index = module
+
+                                             function module.new ()
+                                                 local self = setmetatable({},module)
+                                                 ...
+                                                 return self
+                                             end
+
+                                             function module:Init ()
+                                                ... 
+                                             end
+                                            
+                                             ...
+
+                                             return module
+                </code>
+            </pre>
+
+            <p>
+                pero en Componetizer heredan múltiples eventos y propiedades de dos clases distintas, de las clase Main
+            </p>
+            
+            <figure class="basis-full flex flex-wrap justify-center ">
+                <img class=" border-white w-60" src="/public/Static/componetizer/e9.png" alt="">
+            </figure>
+            y de la clase abstracta Component
+            <figure class="basis-full flex flex-wrap justify-center ">
+                <img class=" border-white w-60" src="/public/Static/componetizer/e10.png" alt="">
+            </figure>
+
+            <p>
+                Todos los scripts modulares dentro de las carpetas Framework heredan de la clase Main, pero solo las guis y componentes heredan de la clase abstracta Component
+                ya que son los únicos que funcionan como componentes. <br>
+                los demás módulos 
+            </p>
+
+        </article>
+    </section>
+
+</section>

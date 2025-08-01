@@ -1,0 +1,85 @@
+<%- include("../partials/header.ejs")%>
+<%- include("../gamesPartials/header.ejs"); %>
+
+<div class="flex flex-row px-20">
+
+  <aside class="sticky top-15 left-10 bg-[#111213] w-80 h-200 mx-10 text-white py-5 px-5">
+    <p class="text-center">Documentation</p>
+
+    <nav class="mt-5 px-5 select-none">
+        <ul class="">
+            <li class="list-disc">
+                <span class="Dlist">Introducción</span>
+
+                <ul class="SubDlist hidden introduction">
+                    <li class="Dlist about" >
+                        <a href="/Frameworks/Componetizer/">Acerca de Componetizer</a>
+                    </li>
+
+                    <li class="list-disc " >
+                        <span class="Dlist">Funcionalidad</span>
+
+                        <ul class="SubDlist hidden functionality">
+                            <li class="Dlist MainStructure">
+                                <a href="/Frameworks/Componetizer/introduction/functionality/MainStructure">Estructura general</a>
+                            </li>
+
+                            <li class="list-disc">
+                                <span class="Dlist">Server</span>
+
+                                <ul class="SubDlist hidden Server">
+                                    
+                                    <li class="Dlist Components">
+                                        <a href="/Frameworks/Componetizer/introduction/functionality/Server/Components">Componentes</a>
+                                    </li>
+                                  
+                                </ul>
+                            </li>
+                            <li class="list-disc">
+                                <span class="Dlist">Client</span>
+
+                                <ul class="SubDlist hidden Client">
+                                    
+                                </ul>
+                            </li>
+                
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+  </aside>
+    
+  <div class="w-300 ">
+    <header class="flex flex-wrap basis-full h-25 ">
+    
+        <h1 class="w-full text-sky-50 text-center text-8xl bg-[#111213] px-10 py-10">Componetizer</h1>
+    
+    </header>
+    
+    <%- include(`../frameworksPartials/componetizer/${Section.join('/')}.ejs`) %>
+
+  </div>
+</div>
+
+<script>
+    const routes = <%- JSON.stringify(Section) %>;
+
+    routes.forEach((el,indx) => {
+        console.log(el,indx,routes.length)
+
+        if (indx == routes.length - 1 ){
+            document.querySelector(`.${el}`).classList.add('SelectedButton')
+        }else{
+            document.querySelector(`.${el}`).classList.remove('hidden')
+        }
+
+    });
+</script>
+
+<script type="module" src="/public/componetizerIndex.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-lua.min.js"></script>
+
+<%- include("../partials/footer.ejs")%>
